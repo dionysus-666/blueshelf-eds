@@ -1,0 +1,77 @@
+/* Block CSS is lazy-loaded with the block; scope everything to .deal-cards */
+.deal-cards > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.deal-cards .deal-card {
+  background: var(--background-color);
+  border: 1px solid #dadada;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.deal-cards .deal-card-image {
+  line-height: 0;
+}
+
+.deal-cards .deal-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.deal-cards .deal-card-body {
+  padding: 16px;
+}
+
+.deal-cards .deal-card-body h3 {
+  margin: 0 0 8px;
+  font-size: var(--heading-font-size-xs);
+}
+
+.deal-cards .price {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.deal-cards .price-sale {
+  color: #bb0628;
+}
+
+.deal-cards .price-was {
+  color: #777;
+  text-decoration: line-through;
+  font-size: 0.9rem;
+}
+
+.deal-cards .badge {
+  background: #ffe000;
+  color: #1d252c;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* variants chosen by the author: "Deal Cards (compact)" / "Deal Cards (carousel)" */
+.deal-cards.compact > ul {
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+}
+
+.deal-cards.carousel > ul {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.deal-cards.carousel .deal-card {
+  min-width: 260px;
+  scroll-snap-align: start;
+}
