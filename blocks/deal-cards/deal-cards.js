@@ -9,7 +9,8 @@
  *  - This decorate() runs in the browser and upgrades that HTML. No bundler, no framework.
  *  - Variants via block options in the doc: "Deal Cards (compact)" / "(carousel)" => CSS classes.
  *
- * Authored row shape (cells):  [ image | title | price (e.g. "$1,299.99 was $1,599.99") | description/link ]
+ * Authored row shape (cells):
+ *   [ image | title | price (e.g. "$1,299.99 was $1,599.99") | description/link ]
  * Authors omit cells; decorate defensively.
  */
 import { createOptimizedPicture } from '../../scripts/aem.js';
